@@ -1,0 +1,39 @@
+name: Run Deals Bot 24/7
+
+on:
+  schedule:
+    # Κάθε 15 λεπτά από 06:00 έως 21:45 UTC (08:00 - 00:00 ώρα Ελλάδας)
+    # 64 εκτελέσεις/ημέρα -> ~1.920 λεπτά/μήνα (εντός του δωρεάν ορίου 2.000 λεπτών)
+    - cron: '*/15 6-21 * * *'
+  workflow_dispatch:  # Επιτρέπει χειροκίνητο τρέξιμο με 1 κλικ για δοκιμή
+
+permissions:
+  contents: write
+
+jobs:
+  scan-deals:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run Deals Bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python deals_bot.py
+
+      - name: Save seen_deals.json
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "Deals Bot"
+          git add seen_deals.json
+          git diff --staged --quiet || (git commit -m "Update seen deals" && git push)
