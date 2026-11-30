@@ -2,10 +2,10 @@ name: Run Deals Bot 24/7
 
 on:
   schedule:
-    # Κάθε 15 λεπτά από 06:00 έως 21:45 UTC (08:00 - 00:00 ώρα Ελλάδας)
-    # 64 εκτελέσεις/ημέρα -> ~1.920 λεπτά/μήνα (εντός του δωρεάν ορίου 2.000 λεπτών)
+    # Private repo: κάθε 15 λεπτά 08:00-00:00 ώρα Ελλάδας (εντός 2.000 δωρεάν λεπτών)
+    # Αν κάνεις το repo Public, άλλαξε τη γραμμή σε: '*/5 * * * *' (κάθε 5 λεπτά, 24/7 δωρεάν)
     - cron: '*/15 6-21 * * *'
-  workflow_dispatch:  # Επιτρέπει χειροκίνητο τρέξιμο με 1 κλικ για δοκιμή
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -29,6 +29,9 @@ jobs:
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          MAX_BUDGET_EUR: ${{ vars.MAX_BUDGET_EUR || '10.0' }}
+          AI_MIN_SCORE: ${{ vars.AI_MIN_SCORE || '7' }}
         run: python deals_bot.py
 
       - name: Save seen_deals.json
