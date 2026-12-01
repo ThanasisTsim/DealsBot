@@ -1,6 +1,34 @@
 {
-  "seen": [],
+  "seen": [
+    "https://www.lagonika.gr/prosfores/amazfit-balance-3-51mm-smartwatch/",
+    "https://www.lagonika.gr/prosfores/laser-engravers-sculpfun-se-prosfora-apo-to-geekbuying/",
+    "https://www.lagonika.gr/prosfores/protzektoras-magcubic-m800-pro-1300ansi-full-hd-auto-focus-android-14/",
+    "https://www.lagonika.gr/prosfores/mystery-token-whats-up-1gb-gia-3-hmeres-sto-e3wteriko-1/",
+    "https://www.lagonika.gr/prosfores/delonghi-prosfores-cyber-week-2026/",
+    "https://www.lagonika.gr/prosfores/epipleon-20-sto-zalando/",
+    "https://www.lagonika.gr/prosfores/ekptwsh-10-sto-eneba/",
+    "https://www.lagonika.gr/prosfores/extra-20-sta-ekptwtika-sthn-puma/",
+    "https://www.lagonika.gr/prosfores/dwrean-metaforika-panelladika-gia-agores-apo-250euro-sta-leroy-merlin/",
+    "https://www.lagonika.gr/prosfores/funko-europe-cyber-week-prosfores-ews-70-epipleon-60euro-12euro-85euro-17euro-120euro-30/",
+    "https://www.lagonika.gr/prosfores/ola-50-sto-foyrno-bonjour-xalkidas/",
+    "https://www.lagonika.gr/prosfores/epilegmena-kallyntika-me-15euro-h-25euro-dwrean-apostolh-apo-th-mac/",
+    "https://www.lagonika.gr/prosfores/ekptwsh-30euro-se-agores-apo-300euro-me-klarna-sto-skroutz/",
+    "https://www.lagonika.gr/prosfores/the-north-face-black-friday-ews-40/",
+    "https://www.lagonika.gr/prosfores/ekptwsh-ews-50-extra-10-sth-g-star-raw/",
+    "https://www.lagonika.gr/prosfores/eset-home-security-premium-antivirus-50/",
+    "https://www.lagonika.gr/prosfores/kafes-apo-ton-grhgorh-1euro-gia-cyber-monday/",
+    "https://www.lagonika.gr/prosfores/extra-20-gia-paraggelies-anw-twn-60euro-sthn-adidas/",
+    "https://www.lagonika.gr/prosfores/samsung-bar-plus-256gb-usb-stick/",
+    "https://www.lagonika.gr/prosfores/plaisio-cyber-deals-ews-20-ekptwsh-me-agora-2-epilegmenwn-proiontwn/"
+  ],
+  "feed_cache": {
+    "https://www.lagonika.gr/feed/": {
+      "etag": "",
+      "last_modified": ""
+    }
+  },
   "last_heartbeat_date": "2026-11-30",
-  "total_runs": 1,
-  "total_alerts": 0
+  "total_runs": 2,
+  "total_alerts": 0,
+  "ai_rejected": 0
 }
