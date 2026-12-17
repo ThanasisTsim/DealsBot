@@ -249,7 +249,9 @@
     "https://www.lagonika.gr/prosfores/pshstaria-ygraerioy-naterial-plancha/",
     "https://www.lagonika.gr/prosfores/15-magenta-pay-cashback-gia-agores-apo-149euro-ston-germano-e3airoyntai-apple-ps5/",
     "https://www.lagonika.gr/prosfores/google-pixel-11-5g-12256gb/",
-    "https://www.lagonika.gr/prosfores/5-europistrofh-ston-sklabenith-me-agores-a3ias-apo-70euro-me-pistwtikh-karta-eurobank/"
+    "https://www.lagonika.gr/prosfores/5-europistrofh-ston-sklabenith-me-agores-a3ias-apo-70euro-me-pistwtikh-karta-eurobank/",
+    "https://www.lagonika.gr/prosfores/garmin-fenix-8-pro-47mm-smartwatch/",
+    "https://www.lagonika.gr/prosfores/mnhmh-teamgroup-t-force-vulcan-32gb-2x16gb-ddr5-6000mhz-cl30/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -262,7 +264,7 @@
     }
   },
   "last_heartbeat_date": "2026-12-17",
-  "total_runs": 28,
+  "total_runs": 29,
   "total_alerts": 5,
   "ai_rejected": 0
 }
