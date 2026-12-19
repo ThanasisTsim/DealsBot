@@ -268,7 +268,8 @@
     "https://www.lagonika.gr/prosfores/dwrean-esim-1gb-global-data-gia-120-xwres-ews-09092027/",
     "https://www.lagonika.gr/prosfores/magnhtiko-podhlato-gymnastikhs-x-bike-homathlon-anadiploymeno-me-1095euro-apo-to-e/",
     "https://www.lagonika.gr/prosfores/hxeio-marshall-woburn-iii-bluetooth-me-330euro/",
-    "https://www.lagonika.gr/prosfores/apple-tv-me-499euromhna-gia-2-mhnes-meta-apo-akyrwsh-se-epilegmenoys-energoys-synd/"
+    "https://www.lagonika.gr/prosfores/apple-tv-me-499euromhna-gia-2-mhnes-meta-apo-akyrwsh-se-epilegmenoys-energoys-synd/",
+    "https://www.lagonika.gr/prosfores/asyrmato-xeiristhrio-steelplay-metaltech-nba-2k25/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -281,7 +282,7 @@
     }
   },
   "last_heartbeat_date": "2026-12-19",
-  "total_runs": 33,
+  "total_runs": 34,
   "total_alerts": 5,
   "ai_rejected": 0
 }
