@@ -276,7 +276,9 @@
     "https://www.lagonika.gr/prosfores/nintendo-switch-lite-tomodachi-life/",
     "https://www.lagonika.gr/prosfores/apple-macbook-neo-13-ips-a18-pro-8gb-256gb/",
     "https://www.lagonika.gr/prosfores/rowenta-compact-power-cyclonic-ro3731-hlektrikh-skoypa-750w-xwris-sakoyla-15lt/",
-    "https://www.lagonika.gr/prosfores/thn-kyriakh-2012-ekptwsh-3euro-gia-agores-10euro-se-proionta-favorina/"
+    "https://www.lagonika.gr/prosfores/thn-kyriakh-2012-ekptwsh-3euro-gia-agores-10euro-se-proionta-favorina/",
+    "https://www.lagonika.gr/prosfores/mnhmh-ram-kingston-fury-renegade-kf436c16rb1216-ddr4-3600mhz-1x16gb/",
+    "https://www.lagonika.gr/prosfores/google-pixel-11-pro-16512gb/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -289,7 +291,7 @@
     }
   },
   "last_heartbeat_date": "2026-12-20",
-  "total_runs": 37,
+  "total_runs": 38,
   "total_alerts": 5,
   "ai_rejected": 0
 }
