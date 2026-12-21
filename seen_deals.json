@@ -281,7 +281,8 @@
     "https://www.lagonika.gr/prosfores/google-pixel-11-pro-16512gb/",
     "https://www.lagonika.gr/prosfores/be-quiet-dark-rock-5-psyktra-epe3ergasth-gia-socket-am4am51200115x1700/",
     "https://www.lagonika.gr/prosfores/le-monde-english-1-xronos-the-new-york-times-all-access-news-games-cooking-a-1/",
-    "https://www.lagonika.gr/prosfores/koyrtina-syskotishs-aldra-1x140x300-ammoy/"
+    "https://www.lagonika.gr/prosfores/koyrtina-syskotishs-aldra-1x140x300-ammoy/",
+    "https://www.lagonika.gr/prosfores/revolut-premium-3-mhnes-dwrean-gia-yparxontes-xrhstes-mydeh-rewards/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -293,8 +294,8 @@
       "last_modified": "Thu, 17 Dec 2026 12:43:31 GMT"
     }
   },
-  "last_heartbeat_date": "2026-12-20",
-  "total_runs": 40,
+  "last_heartbeat_date": "2026-12-21",
+  "total_runs": 41,
   "total_alerts": 5,
   "ai_rejected": 0
 }
