@@ -314,7 +314,8 @@
     "https://www.lagonika.gr/prosfores/set-dwroy-mwroy-a3esoyar-mpanioy-miniland-bath-kit-4tmx/",
     "https://www.lagonika.gr/prosfores/logitech-g502-x-plus-asyrmato-gaming-pontiki-1/",
     "https://www.lagonika.gr/prosfores/iherb-15-gia-agores-anw-twn-50euro-20-gia-agores-anw-twn-65euro-se-ola-ta-proiont/",
-    "https://www.lagonika.gr/prosfores/logitech-g-g515-tkl-gaming-ensyrmato-mhxaniko-plhktrologio-rgb-us/"
+    "https://www.lagonika.gr/prosfores/logitech-g-g515-tkl-gaming-ensyrmato-mhxaniko-plhktrologio-rgb-us/",
+    "https://www.lagonika.gr/prosfores/ekptwsh-h-a3ia-toy-fpa-gia-3-epilegmena-eidh-ston-kwtsobolo/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -327,7 +328,7 @@
     }
   },
   "last_heartbeat_date": "2026-12-24",
-  "total_runs": 50,
+  "total_runs": 51,
   "total_alerts": 5,
   "ai_rejected": 0
 }
