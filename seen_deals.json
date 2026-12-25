@@ -315,7 +315,8 @@
     "https://www.lagonika.gr/prosfores/logitech-g502-x-plus-asyrmato-gaming-pontiki-1/",
     "https://www.lagonika.gr/prosfores/iherb-15-gia-agores-anw-twn-50euro-20-gia-agores-anw-twn-65euro-se-ola-ta-proiont/",
     "https://www.lagonika.gr/prosfores/logitech-g-g515-tkl-gaming-ensyrmato-mhxaniko-plhktrologio-rgb-us/",
-    "https://www.lagonika.gr/prosfores/ekptwsh-h-a3ia-toy-fpa-gia-3-epilegmena-eidh-ston-kwtsobolo/"
+    "https://www.lagonika.gr/prosfores/ekptwsh-h-a3ia-toy-fpa-gia-3-epilegmena-eidh-ston-kwtsobolo/",
+    "https://www.lagonika.gr/prosfores/the-dark-eye-memoria-sto-gog-pc-game/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -328,7 +329,7 @@
     }
   },
   "last_heartbeat_date": "2026-12-25",
-  "total_runs": 52,
+  "total_runs": 53,
   "total_alerts": 5,
   "ai_rejected": 0
 }
