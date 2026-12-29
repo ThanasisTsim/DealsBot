@@ -342,7 +342,10 @@
     "https://www.lagonika.gr/prosfores/playstation-portal-sta-219euro-apo-germano-3285euro-me-magenta-pay/",
     "https://www.lagonika.gr/prosfores/kafekopteio-rizopoylos-ekptwsh-ews-40-se-kafedes/",
     "https://www.lagonika.gr/prosfores/hori-usb-to-lan-adapter-for-switch-1/",
-    "https://www.lagonika.gr/prosfores/ekptwsh-h-a3ia-toy-fpa-gia-3-epilegmena-eidh-apo-ton-kwtsobolo/"
+    "https://www.lagonika.gr/prosfores/ekptwsh-h-a3ia-toy-fpa-gia-3-epilegmena-eidh-apo-ton-kwtsobolo/",
+    "https://www.lagonika.gr/prosfores/nioh-2-ps4-1/",
+    "https://www.lagonika.gr/prosfores/suunto-run-2-stainless-steel-64gb-46mm-smartwatch-all-black/",
+    "https://www.lagonika.gr/prosfores/kydos-qled-55-4k-smart-thleorash-k55vu22sq00/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -355,7 +358,7 @@
     }
   },
   "last_heartbeat_date": "2026-12-29",
-  "total_runs": 64,
+  "total_runs": 65,
   "total_alerts": 5,
   "ai_rejected": 0
 }
