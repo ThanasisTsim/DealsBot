@@ -354,7 +354,12 @@
     "https://www.lagonika.gr/prosfores/jabra-evolve3-75-asyrmata-akoystika/",
     "https://www.lagonika.gr/prosfores/diafores-prosfores-supermarket-sth-wolt-px-15euro-se-paraggelies-apo-60euro/",
     "https://www.lagonika.gr/prosfores/euronbank-europistrofh-10-me-pistwtikhs-h-3-me-xrewstikes-kartes-se-ikea-interspor/",
-    "https://www.lagonika.gr/prosfores/powerbank-me-aerosympiesth-ultimate-speed-upk-10-h5-sta-lidl-apo-0201/"
+    "https://www.lagonika.gr/prosfores/powerbank-me-aerosympiesth-ultimate-speed-upk-10-h5-sta-lidl-apo-0201/",
+    "https://www.lagonika.gr/prosfores/agorazontas-dyo-proionta-jbl-pairneis-to-2o-sth-mish-timh-sto-plaisio/",
+    "https://www.lagonika.gr/prosfores/21-figoyres-funko-pop-apo-efantasy/",
+    "https://www.lagonika.gr/prosfores/google-pixel-10-12gb128gb-smartphone/",
+    "https://www.lagonika.gr/prosfores/cnc-machine-two-trees-ttc3018-300x180mmx40mm/",
+    "https://www.lagonika.gr/prosfores/annas-quest-sto-gog-pc-game/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -367,7 +372,7 @@
     }
   },
   "last_heartbeat_date": "2026-12-30",
-  "total_runs": 66,
+  "total_runs": 67,
   "total_alerts": 5,
   "ai_rejected": 0
 }
