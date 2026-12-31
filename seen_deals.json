@@ -363,7 +363,11 @@
     "https://www.lagonika.gr/super-market/prosfores-super-market-apo-pempth-3112-ews-trith-0501/",
     "https://www.lagonika.gr/prosfores/asyrmato-mikrofwno-karaoke-bluetooth-fwta-me-154euro-apo-to-e-shopgr/",
     "https://www.lagonika.gr/prosfores/dwrean-aperiorista-data-gia-24-wres-apo-vodafone-cu/",
-    "https://www.lagonika.gr/prosfores/epilegmenes-fwtografikes-mhxanes-me-ekptwsh-toy-fpa-se-syndyasmo-me-8hkh/"
+    "https://www.lagonika.gr/prosfores/epilegmenes-fwtografikes-mhxanes-me-ekptwsh-toy-fpa-se-syndyasmo-me-8hkh/",
+    "https://www.lagonika.gr/prosfores/kwtsobolos-25-gia-2-diaforetika-epilegmena-proionta-mono-online/",
+    "https://www.lagonika.gr/prosfores/huawei-freebuds-neo-tws-akoystika/",
+    "https://www.lagonika.gr/prosfores/google-pixel-11-pro-xl-16gb512gb-smartphone/",
+    "https://www.lagonika.gr/prosfores/ekptwsh-14-sta-paixnidia-sthn-eneba/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -376,7 +380,7 @@
     }
   },
   "last_heartbeat_date": "2026-12-31",
-  "total_runs": 69,
+  "total_runs": 70,
   "total_alerts": 5,
   "ai_rejected": 0
 }
