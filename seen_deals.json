@@ -359,7 +359,8 @@
     "https://www.lagonika.gr/prosfores/21-figoyres-funko-pop-apo-efantasy/",
     "https://www.lagonika.gr/prosfores/google-pixel-10-12gb128gb-smartphone/",
     "https://www.lagonika.gr/prosfores/cnc-machine-two-trees-ttc3018-300x180mmx40mm/",
-    "https://www.lagonika.gr/prosfores/annas-quest-sto-gog-pc-game/"
+    "https://www.lagonika.gr/prosfores/annas-quest-sto-gog-pc-game/",
+    "https://www.lagonika.gr/super-market/prosfores-super-market-apo-pempth-3112-ews-trith-0501/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -372,7 +373,7 @@
     }
   },
   "last_heartbeat_date": "2026-12-30",
-  "total_runs": 67,
+  "total_runs": 68,
   "total_alerts": 5,
   "ai_rejected": 0
 }
