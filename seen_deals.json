@@ -360,7 +360,10 @@
     "https://www.lagonika.gr/prosfores/google-pixel-10-12gb128gb-smartphone/",
     "https://www.lagonika.gr/prosfores/cnc-machine-two-trees-ttc3018-300x180mmx40mm/",
     "https://www.lagonika.gr/prosfores/annas-quest-sto-gog-pc-game/",
-    "https://www.lagonika.gr/super-market/prosfores-super-market-apo-pempth-3112-ews-trith-0501/"
+    "https://www.lagonika.gr/super-market/prosfores-super-market-apo-pempth-3112-ews-trith-0501/",
+    "https://www.lagonika.gr/prosfores/asyrmato-mikrofwno-karaoke-bluetooth-fwta-me-154euro-apo-to-e-shopgr/",
+    "https://www.lagonika.gr/prosfores/dwrean-aperiorista-data-gia-24-wres-apo-vodafone-cu/",
+    "https://www.lagonika.gr/prosfores/epilegmenes-fwtografikes-mhxanes-me-ekptwsh-toy-fpa-se-syndyasmo-me-8hkh/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -372,8 +375,8 @@
       "last_modified": "Thu, 17 Dec 2026 12:43:31 GMT"
     }
   },
-  "last_heartbeat_date": "2026-12-30",
-  "total_runs": 68,
+  "last_heartbeat_date": "2026-12-31",
+  "total_runs": 69,
   "total_alerts": 5,
   "ai_rejected": 0
 }
