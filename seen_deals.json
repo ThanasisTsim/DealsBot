@@ -367,7 +367,8 @@
     "https://www.lagonika.gr/prosfores/kwtsobolos-25-gia-2-diaforetika-epilegmena-proionta-mono-online/",
     "https://www.lagonika.gr/prosfores/huawei-freebuds-neo-tws-akoystika/",
     "https://www.lagonika.gr/prosfores/google-pixel-11-pro-xl-16gb512gb-smartphone/",
-    "https://www.lagonika.gr/prosfores/ekptwsh-14-sta-paixnidia-sthn-eneba/"
+    "https://www.lagonika.gr/prosfores/ekptwsh-14-sta-paixnidia-sthn-eneba/",
+    "https://www.lagonika.gr/prosfores/15-public-wallet-epistrofh-se-ola-ta-proionta-ektos-apo-apple-dyson-konsoles/"
   ],
   "feed_cache": {
     "https://www.lagonika.gr/feed/": {
@@ -380,7 +381,7 @@
     }
   },
   "last_heartbeat_date": "2026-12-31",
-  "total_runs": 70,
+  "total_runs": 71,
   "total_alerts": 5,
   "ai_rejected": 0
 }
